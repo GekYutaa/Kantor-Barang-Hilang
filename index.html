@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kantor Barang Hilang, khusus yang bukan barang</title>
+<meta name="description" content="Motivasi, jam tidur, atau fokus kamu hilang? Isi formulirnya, nanti dicap dan dicarikan. Dompet dan kunci motor silakan ke kantor sebelah.">
+<meta name="author" content="Shintya">
+<meta name="theme-color" content="#E1EEE7">
+
+<!-- Pratinjau waktu link dibagikan. Kalau alamat webnya beda, ganti dua URL di bawah ini. -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:title" content="Kantor Barang Hilang">
+<meta property="og:description" content="Khusus yang bukan barang. Motivasi, jam tidur, dan fokus bisa dilaporkan di sini.">
+<meta property="og:url" content="https://gekyutaa.github.io/kantor-barang-hilang/">
+<meta property="og:image" content="https://gekyutaa.github.io/kantor-barang-hilang/aset/pratinjau.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="aset/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="aset/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="isi.js" defer></script>
+<script src="script.js" defer></script>
+</head>
+<body>
+
+<a class="lompat" href="#formulir">Langsung ke formulir</a>
+
+<!-- ============ GAMBAR YANG DIPAKAI ULANG ============ -->
+<svg class="gudang-gambar" aria-hidden="true" focusable="false">
+  <defs>
+    <path id="bentuk-g" d="M468.3 698Q259.6 698 154.8 610Q50 522 50 342.2Q50 224.5 105 145.3Q159.9 66.2 263.9 26.2Q367.8 -13.8 514 -13.8Q602.7 -13.8 679.6 2.5Q756.5 18.8 814.9 51Q873.3 83.3 905.8 132.1Q938.4 180.9 938.4 245.9H719.4Q719.4 221.4 703.8 202.6Q688.2 183.8 660.7 171.6Q633.2 159.4 598.1 153.3Q563.1 147.2 523.9 147.2Q465.3 147.2 420 158.9Q374.8 170.6 343.7 194.1Q312.5 217.5 296.7 251.5Q280.9 285.6 280.9 330V354Q280.9 417.3 306.8 457.9Q332.7 498.4 383.2 517.7Q433.7 537 507.9 537Q568.8 537 616.5 526.2Q664.3 515.4 691.5 493.8Q718.7 472.2 718.7 442.3V437.4H493.9V302H939.4V686H809.9L789.3 606.8Q750 637.4 701.2 658Q652.4 678.5 594.4 688.3Q536.3 698 468.3 698Z"/>
+  </defs>
+
+  <symbol id="stempel" viewBox="0 0 200 210">
+    <g stroke="#241A4D" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path fill="#A9663B" d="M100 6c22 0 36 15 36 33 0 20-16 27-16 47v28H80V86c0-20-16-27-16-47C64 21 78 6 100 6z"/>
+      <path fill="none" stroke="#D79A6B" stroke-width="6" d="M80 40c0-9 6-15 13-17"/>
+      <rect fill="#CDB67F" x="58" y="112" width="84" height="22" rx="5"/>
+      <path fill="#33265F" d="M34 134h132c8 0 14 6 14 14v30H20v-30c0-8 6-14 14-14z"/>
+      <rect fill="#6A4FD0" x="26" y="178" width="148" height="18" rx="4"/>
+    </g>
+  </symbol>
+
+  <!-- Wadah di rak temuan. Garis putus-putus = yang tidak kelihatan. -->
+  <symbol id="wadah-kardus" viewBox="0 0 160 150">
+    <path class="hantu" d="M59 38c0-15 9-24 22-24s22 8 22 20c0 15-20 16-20 32M83 84v1"/>
+    <g class="garis">
+      <path fill="#B79F66" d="M28 82L12 60h42l12 22z"/>
+      <path fill="#B79F66" d="M132 82l16-22h-42L94 82z"/>
+      <path fill="#CDB67F" d="M28 82h104v65H28z"/>
+      <path fill="#EFE3BF" d="M70 82h20v24H70z"/>
+      <path fill="none" d="M40 134h24M40 125h14"/>
+    </g>
+  </symbol>
+  <symbol id="wadah-toples" viewBox="0 0 160 150">
+    <g class="garis">
+      <path fill="#fff" fill-opacity=".62" d="M46 44h68c0 9 11 12 11 27v59c0 11-6 17-17 17H52c-11 0-17-6-17-17V71c0-15 11-18 11-27z"/>
+      <rect fill="#F7C2CE" x="41" y="22" width="78" height="22" rx="4"/>
+      <path fill="none" d="M54 22v22M67 22v22M80 22v22M93 22v22M106 22v22" stroke-width="2"/>
+    </g>
+    <path class="hantu" d="M80 134c-15 0-24-10-24-23 0-17 15-21 13-40 14 6 19 18 18 28 4-2 6-6 6-11 7 6 11 14 11 23 0 14-9 23-24 23z"/>
+  </symbol>
+  <symbol id="wadah-kaleng" viewBox="0 0 160 150">
+    <path class="hantu" d="M97 6l6 14 15 1-12 10 4 15-13-8-13 8 4-15-12-10 15-1z"/>
+    <g class="garis">
+      <ellipse fill="#F7DF72" cx="30" cy="112" rx="15" ry="35" transform="rotate(-12 30 112)"/>
+      <ellipse fill="none" cx="31" cy="112" rx="8" ry="25" transform="rotate(-12 31 112)" stroke-width="2"/>
+      <ellipse fill="#33265F" cx="98" cy="90" rx="48" ry="12"/>
+      <path fill="#FFF7DF" d="M64 92c-7-3-9-11-4-15-3-6 3-13 9-11 2-7 12-8 15-3 6-4 14 1 13 7 6 2 7 10 2 14 1 6-6 11-11 8-5 5-13 4-15-1-4 2-7 2-9 1z"/>
+      <path fill="#FFF7DF" d="M96 94c-6-4-6-12-1-15-1-6 6-11 11-9 4-5 13-4 15 2 6-1 11 6 8 11 4 4 1 11-4 12-2 5-9 6-13 3-5 3-13 1-16-4z"/>
+      <path fill="none" stroke-width="2" d="M72 76h1M80 71h1M86 79h1M77 83h1M104 81h1M113 77h1M119 85h1M109 89h1"/>
+      <path fill="#4B32A6" d="M50 90c0 7 21 12 48 12s48-5 48-12v45c0 7-21 12-48 12s-48-5-48-12z"/>
+      <path fill="#F7C2CE" d="M50 112c0 7 21 12 48 12s48-5 48-12v12c0 7-21 12-48 12s-48-5-48-12z"/>
+    </g>
+  </symbol>
+  <symbol id="wadah-amplop" viewBox="0 0 160 150">
+    <path class="hantu" d="M48 8h66c6 0 10 4 10 10v20c0 6-4 10-10 10H92L80 62l-3-14H48c-6 0-10-4-10-10V18c0-6 4-10 10-10z"/>
+    <g class="garis" transform="rotate(-4 80 147)">
+      <rect fill="#fff" x="22" y="74" width="116" height="73" rx="3"/>
+      <path fill="none" d="M22 147l46-39M138 147l-46-39"/>
+      <path fill="#fff" d="M22 76l52 42c4 3 8 3 12 0l52-42z"/>
+      <circle fill="#F7C2CE" cx="80" cy="117" r="11"/>
+    </g>
+  </symbol>
+  <symbol id="wadah-kresek" viewBox="0 0 160 150">
+    <g class="garis">
+      <path fill="#F7C2CE" d="M37 62c0-28 6-46 15-46 8 0 9 16 9 38zM123 62c0-28-6-46-15-46-8 0-9 16-9 38z"/>
+      <path fill="#F7C2CE" d="M37 58c-2 28-13 52-12 76 1 9 8 13 21 13h68c13 0 20-4 21-13 1-24-10-48-12-76-24 10-62 10-86 0z"/>
+      <path fill="none" stroke-width="2" d="M48 76c-2 14-6 26-6 40M112 76c2 14 6 26 6 40M47 28c-2 8-2 16-2 24M113 28c2 8 2 16 2 24"/>
+    </g>
+    <circle class="hantu" cx="80" cy="108" r="25"/>
+    <text class="rupiah" x="80" y="115" text-anchor="middle">Rp</text>
+  </symbol>
+  <symbol id="wadah-botol" viewBox="0 0 160 150">
+    <g class="garis">
+      <path fill="#A9663B" d="M69 8h22l-3 26H72z"/>
+      <path fill="#D9D1F5" fill-opacity=".85" d="M66 30h28v26c0 12 26 14 26 42v37c0 8-5 12-12 12H52c-7 0-12-4-12-12V98c0-28 26-30 26-42z"/>
+      <path fill="none" d="M62 40h36"/>
+    </g>
+    <path class="hantu" d="M62 128c-8 0-12-5-12-11 0-7 5-10 11-10 1-9 8-14 17-14 8 0 14 4 16 11 9-1 16 4 16 12 0 7-5 12-13 12z"/>
+  </symbol>
+  <symbol id="wadah-weker" viewBox="0 0 160 150">
+    <g class="garis">
+      <path fill="none" stroke-width="5" d="M50 128l-13 18M110 128l13 18M80 46V30M70 30h20"/>
+      <path fill="#F7DF72" d="M36 66C24 54 28 36 44 30c12-4 22 2 26 12zM124 66c12-12 8-30-8-36-12-4-22 2-26 12z"/>
+      <circle fill="#4B32A6" cx="80" cy="92" r="48"/>
+      <circle fill="#fff" cx="80" cy="92" r="37"/>
+      <path fill="none" d="M80 61v5M80 118v5M49 92h5M106 92h5"/>
+      <circle fill="#241A4D" cx="80" cy="92" r="3"/>
+    </g>
+    <path class="hantu" d="M80 85V70M87 96l14 8"/>
+  </symbol>
+  <symbol id="wadah-huruf" viewBox="0 0 160 150">
+    <g class="garis" opacity=".9">
+      <path fill="none" stroke-width="2" d="M6 147h18M136 147h16"/>
+      <path fill="#fff" d="M8 141h10v6H8zM10 141v-9M16 141v-9M10 137h6M10 133h6" stroke-width="2"/>
+      <path fill="#fff" d="M142 137l9 5-3 5-9-5zM140 141l-8 4" stroke-width="2"/>
+    </g>
+    <g class="huruf-temuan" transform="rotate(-5 80 147) translate(18 57) scale(.128)">
+      <use href="#bentuk-g" x="42" y="26" fill="#6A4FD0"/>
+      <use href="#bentuk-g" fill="#241A4D"/>
+      <circle cx="150" cy="350" r="22" fill="#93C7BA"/>
+      <circle cx="830" cy="380" r="22" fill="#93C7BA"/>
+    </g>
+  </symbol>
+</svg>
+
+<!-- ============ RUANG DEPAN: PAPAN NAMA, LOKET, FORMULIR ============ -->
+<header class="lorong">
+  <nav aria-label="Bagian kantor">
+    <a href="#buku">Laporan kamu <span class="jumlah" id="jumlah-laporan">0</span></a>
+    <a href="#rak">Barang temuan</a>
+  </nav>
+  <button type="button" class="tombol-suara" id="tombol-suara" aria-pressed="true">
+    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M3 9h4l5-4.5v15L7 15H3z"/><path class="ada-suara" d="M15.5 8.5c2 1.9 2 5.1 0 7M18 5.5c3.7 3.5 3.7 9.5 0 13"/><path class="tanpa-suara" d="M16 9.5l5 5M21 9.5l-5 5"/></svg>
+    <span>Suara nyala</span>
+  </button>
+</header>
+
+<main>
+<section class="depan" id="depan">
+
+  <div class="papan-area">
+    <h1 class="papan" id="papan">
+      <span class="sr">Kantor Barang Hilang</span>
+      <span class="papan-baris" aria-hidden="true">KANTOR</span>
+      <span class="papan-baris" aria-hidden="true">BARANG</span>
+      <span class="papan-baris"><span aria-hidden="true">HILAN</span><button type="button" class="huruf-g" id="huruf-g" aria-label="Tanya petugas soal huruf G di papan nama"><svg viewBox="0 -14 1012 712" aria-hidden="true" focusable="false"><g class="g-bekas"><use href="#bentuk-g"/><circle cx="165" cy="342" r="17"/><circle cx="830" cy="375" r="17"/></g><g class="g-asli"><use href="#bentuk-g"/></g></svg></button></span>
+    </h1>
+    <p class="papan-sub">Khusus yang bukan barang.</p>
+    <p class="papan-teks">Motivasi, jam tidur, niat olahraga, alasan masuk dapur. Isi formulirnya, nanti dicap dan dicarikan. Dompet dan kunci motor silakan ke kantor sebelah.</p>
+  </div>
+
+  <div class="loket-area">
+  <aside class="loket" id="loket" data-wajah="datar" aria-label="Loket petugas">
+    <p class="loket-plat">Loket 3, Bu Sirna</p>
+    <div class="loket-jendela">
+      <svg class="loket-ruang" viewBox="0 0 480 270" aria-hidden="true" focusable="false">
+        <g class="ruang-tembok"><rect width="480" height="270" fill="#5F9F91"/><path fill="#6BAA9C" d="M0 0h480v150H0z"/></g>
+        <g stroke="#241A4D" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+          <!-- jam dinding, jarumnya mengikuti waktu pengunjung -->
+          <g class="jam-dinding" transform="translate(46 54)">
+            <circle r="28" fill="#fff"/>
+            <path fill="none" stroke-width="2" d="M0-23v4M0 19v4M-23 0h4M19 0h4"/>
+            <path id="jarum-jam" fill="none" stroke-width="4" d="M0 0v-12"/>
+            <path id="jarum-menit" fill="none" d="M0 0v-19"/>
+          </g>
+
+          <!-- Bu Sirna -->
+          <g class="petugas">
+            <circle cx="150" cy="38" r="19" fill="#33265F"/>
+            <path fill="none" stroke="#5B4A93" stroke-width="2.5" d="M140 32c5-5 13-6 19-2"/>
+            <path fill="#33265F" d="M97 118c0-44 21-68 53-68s53 24 53 68c0 18-5 34-12 44h-82c-7-10-12-26-12-44z"/>
+            <path fill="#CDB67F" d="M58 270c2-40 14-58 46-64l28-6h36l28 6c32 6 44 24 46 64z"/>
+            <path fill="#B97C52" d="M133 176h34v28c-5 12-29 12-34 0z"/>
+            <path fill="#E3D2A2" d="M133 199l-16 8 20 24 13-15 13 15 20-24-16-8-17 17z"/>
+            <path fill="#D8C48F" d="M72 214l24-7 4 10-24 8zM228 214l-24-7-4 10 24 8z"/>
+            <path fill="none" d="M150 232v38"/>
+            <rect x="172" y="240" width="46" height="17" rx="2" fill="#fff"/>
+            <path fill="#C2AA70" d="M84 240h36v24H84z"/><path fill="none" d="M84 248h36M96 240v-10"/>
+            <circle cx="106" cy="134" r="9" fill="#C98A5E"/><circle cx="194" cy="134" r="9" fill="#C98A5E"/>
+            <circle cx="105" cy="147" r="3.5" fill="#F7DF72"/><circle cx="195" cy="147" r="3.5" fill="#F7DF72"/>
+            <path fill="#D89D6F" d="M109 110c0-26 16-42 41-42s41 16 41 42v24c0 32-19 54-41 54s-41-22-41-54z"/>
+            <path fill="#33265F" d="M107 124c-4-38 15-60 43-60s47 22 43 60c-6-18-18-30-34-35-14 17-38 17-52 35z"/>
+
+            <g class="alis" fill="none" stroke-width="4.5"><path d="M119 113c5-4 12-4 17-1"/><path d="M164 112c5-3 12-3 17 1"/></g>
+            <g class="mata">
+              <ellipse cx="128" cy="128" rx="10" ry="8.5" fill="#fff"/><ellipse cx="172" cy="128" rx="10" ry="8.5" fill="#fff"/>
+              <g class="bola-mata" fill="#241A4D" stroke="none"><circle cx="128" cy="129" r="4.6"/><circle cx="172" cy="129" r="4.6"/></g>
+            </g>
+            <g class="kelopak" fill="#C98A5E">
+              <path d="M117 128c0-7 5-11 11-11s11 4 11 11z"/><path d="M161 128c0-7 5-11 11-11s11 4 11 11z"/>
+            </g>
+            <g class="kacamata" fill="#fff" fill-opacity=".28">
+              <path d="M113 142h30c0 12-6 18-15 18s-15-6-15-18z"/><path d="M157 142h30c0 12-6 18-15 18s-15-6-15-18z"/>
+              <path fill="none" d="M143 144c4-3 10-3 14 0M113 142l-7-4M187 142l7-4"/>
+            </g>
+            <path fill="none" d="M149 136c-3 7-5 11-1 14"/>
+            <path class="mulut mulut-datar" fill="none" stroke-width="3.5" d="M139 172c7-2 15-2 22 0"/>
+            <path class="mulut mulut-senyum" fill="none" stroke-width="3.5" d="M138 170c7 6 17 6 24 0"/>
+            <ellipse class="mulut mulut-o" cx="150" cy="172" rx="6" ry="7" fill="#7A2F45"/>
+          </g>
+        </g>
+        <text x="195" y="253" text-anchor="middle" class="nama-dada">SIRNA</text>
+      </svg>
+      <p class="ucapan" id="ucapan"></p>
+      <div class="kilau" aria-hidden="true"></div>
+    </div>
+    <div class="loket-meja" aria-hidden="true">
+      <span class="tempel">Harap antre, walau sendirian</span>
+      <span class="bantalan"></span>
+      <svg class="stempel-meja" viewBox="0 0 200 210"><use href="#stempel"/></svg>
+    </div>
+  </aside>
+  </div>
+
+  <div class="tumpukan" id="tumpukan">
+
+    <!-- Lembar putih: formulir -->
+    <form class="kertas formulir" id="formulir" novalidate>
+      <header class="kop">
+        <h2>Laporan kehilangan</h2>
+        <p class="kop-kode">Formulir BH-01</p>
+        <p class="kop-ket">Rangkap tiga: putih untuk kantor, merah&nbsp;muda untuk kamu, kuning untuk semesta.</p>
+      </header>
+
+      <div class="kolom">
+        <label class="kolom-nama" for="f-nama"><span class="no">1</span> Nama pelapor</label>
+        <div class="kolom-isi">
+          <input class="ketik" id="f-nama" name="nama" type="text" maxlength="40" autocomplete="off" placeholder="boleh dikosongkan">
+        </div>
+      </div>
+
+      <div class="kolom">
+        <label class="kolom-nama" for="f-barang"><span class="no">2</span> Apa yang hilang</label>
+        <div class="kolom-isi">
+          <input class="ketik" id="f-barang" name="barang" type="text" maxlength="60" autocomplete="off" placeholder="misalnya: motivasi" required aria-describedby="galat-barang">
+          <p class="galat" id="galat-barang" hidden>Isi dulu nomor 2. Kami belum bisa mencari sesuatu yang belum disebut.</p>
+          <div class="sering" role="group" aria-label="Yang sering dilaporkan">
+            <button type="button" data-pilih="Jam tidur">Jam tidur</button>
+            <button type="button" data-pilih="Motivasi">Motivasi</button>
+            <button type="button" data-pilih="Fokus">Fokus</button>
+            <button type="button" data-pilih="Kesabaran">Kesabaran</button>
+            <button type="button" data-pilih="Kepastian">Kepastian</button>
+            <button type="button" data-pilih="Ide">Ide</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="kolom">
+        <label class="kolom-nama" for="f-lokasi"><span class="no">3</span> Terakhir terlihat</label>
+        <div class="kolom-isi">
+          <input class="ketik" id="f-lokasi" name="lokasi" type="text" maxlength="60" autocomplete="off" placeholder="misalnya: di kasur">
+        </div>
+      </div>
+
+      <div class="kolom" role="radiogroup" aria-labelledby="l-sejak">
+        <span class="kolom-nama" id="l-sejak"><span class="no">4</span> Hilang sejak</span>
+        <div class="kolom-isi silang">
+          <label><input type="radio" name="sejak" value="Barusan"> Barusan</label>
+          <label><input type="radio" name="sejak" value="Tadi pagi"> Tadi pagi</label>
+          <label><input type="radio" name="sejak" value="Senin kemarin"> Senin kemarin</label>
+          <label><input type="radio" name="sejak" value="Bulan lalu"> Bulan lalu</label>
+          <label><input type="radio" name="sejak" value="Tahun lalu"> Tahun lalu</label>
+          <label><input type="radio" name="sejak" value="Tidak yakin pernah punya"> Tidak yakin pernah punya</label>
+        </div>
+      </div>
+
+      <div class="kolom">
+        <label class="kolom-nama" for="f-ciri"><span class="no">5</span> Ciri-ciri</label>
+        <div class="kolom-isi">
+          <textarea class="ketik" id="f-ciri" name="ciri" rows="2" maxlength="110" placeholder="misalnya: kecil, gampang kabur, alergi notifikasi"></textarea>
+        </div>
+      </div>
+
+      <div class="kolom" role="radiogroup" aria-labelledby="l-panik" aria-describedby="arti-panik">
+        <span class="kolom-nama" id="l-panik"><span class="no">6</span> Tingkat kepanikan</span>
+        <div class="kolom-isi">
+          <div class="lingkari" id="lingkari">
+            <label><input type="radio" name="panik" value="1"><span>1</span></label>
+            <label><input type="radio" name="panik" value="2" checked><span>2</span></label>
+            <label><input type="radio" name="panik" value="3"><span>3</span></label>
+            <label><input type="radio" name="panik" value="4"><span>4</span></label>
+            <label><input type="radio" name="panik" value="5"><span>5</span></label>
+          </div>
+          <p class="arti-panik" id="arti-panik" aria-live="polite">Agak kepikiran</p>
+        </div>
+      </div>
+
+      <div class="serahkan">
+        <button type="submit" class="tombol utama" id="tombol-serahkan">Serahkan laporan</button>
+        <p>Nomor 2 wajib diisi. Yang lain boleh kosong.</p>
+      </div>
+    </form>
+
+    <!-- Lembar merah muda: tiket untuk pelapor. Kalau ditolak, warnanya putih. -->
+    <article class="kertas tiket" id="tiket" hidden aria-labelledby="tiket-judul">
+      <header class="tiket-kop">
+        <div>
+          <h2 id="tiket-judul" tabindex="-1">Tanda terima</h2>
+          <p class="tiket-nomor" data-tiket="nomor"></p>
+          <p class="tiket-waktu" data-tiket="waktu"></p>
+        </div>
+        <div class="tempat-cap">
+          <canvas class="cap" id="cap" width="640" height="640" aria-hidden="true"></canvas>
+          <svg class="stempel-jatuh" viewBox="0 0 200 210" aria-hidden="true"><use href="#stempel"/></svg>
+          <span class="sr" data-tiket="status"></span>
+        </div>
+      </header>
+
+      <dl class="tiket-data">
+        <div><dt>Pelapor</dt><dd data-tiket="nama"></dd></div>
+        <div class="besar"><dt>Yang hilang</dt><dd data-tiket="barang"></dd></div>
+        <div><dt>Terakhir terlihat</dt><dd data-tiket="lokasi"></dd></div>
+        <div><dt>Hilang sejak</dt><dd data-tiket="sejak"></dd></div>
+        <div><dt>Ciri-ciri</dt><dd data-tiket="ciri"></dd></div>
+        <div data-baris="tangani"><dt>Penanganan</dt><dd data-tiket="tangani"></dd></div>
+      </dl>
+
+      <dl class="tiket-catatan">
+        <div><dt>Catatan petugas</dt><dd data-tiket="catatan"></dd></div>
+        <div data-baris="dugaan"><dt>Dugaan lokasi</dt><dd data-tiket="dugaan"></dd></div>
+        <div data-baris="peluang"><dt>Peluang ketemu</dt><dd data-tiket="peluang"></dd></div>
+        <div><dt data-tiket="label-saran">Sambil menunggu</dt><dd data-tiket="saran"></dd></div>
+      </dl>
+
+      <footer class="tiket-kaki">
+        <svg class="paraf" viewBox="0 0 220 80" aria-hidden="true" focusable="false"><path id="bentuk-paraf" d="M34 22c-12-12-28 0-18 12 9 10 24 12 18 25-5 10-22 6-20-4 3-12 28-12 38-20 4-4 8 12 4 20 8-14 14-22 17-16 2 6-4 16 3 14 8-3 10-18 17-16 5 2-3 16 5 15 9-1 12-16 20-15 6 1-6 17 4 16 24-2 40-26 90-30"/></svg>
+        <p>Bu Sirna, Loket 3</p>
+      </footer>
+
+      <div class="tiket-aksi" id="tiket-aksi">
+        <button type="button" class="tombol utama" id="tombol-unduh">Unduh tiket</button>
+        <button type="button" class="tombol" id="tombol-bagikan" hidden>Bagikan</button>
+        <button type="button" class="tombol" id="tombol-lagi">Lapor lagi</button>
+      </div>
+    </article>
+
+    <!-- Lembar tanpa cap: untuk yang tidak dijadikan bahan bercanda -->
+    <article class="kertas hening" id="hening" hidden aria-labelledby="hening-judul">
+      <h2 id="hening-judul" tabindex="-1"></h2>
+      <div id="hening-isi"></div>
+      <div class="hening-aksi" id="hening-tautan"></div>
+      <p class="hening-ket">Tulisan kamu tidak kami simpan.</p>
+      <button type="button" class="tombol" id="tombol-kembali">Kembali ke formulir</button>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ BUKU REGISTER ============ -->
+<section class="buku" id="buku" aria-labelledby="buku-judul">
+  <div class="buku-dalam">
+    <h2 id="buku-judul">Buku laporan kamu</h2>
+    <p class="buku-ringkas" id="buku-ringkas"></p>
+    <ul class="buku-daftar" id="buku-daftar"></ul>
+    <div class="buku-kosong" id="buku-kosong">
+      <p>Belum ada laporan. Kalau semuanya masih lengkap, selamat. Kalau belum yakin, coba cek motivasi.</p>
+      <a class="tombol" href="#formulir">Isi formulir</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RAK BARANG TEMUAN ============ -->
+<section class="rak" id="rak" aria-labelledby="rak-judul">
+  <div class="rak-dalam">
+    <h2 id="rak-judul">Rak barang temuan</h2>
+    <p class="rak-teks">Sudah ketemu, tapi pemiliknya belum datang. Kalau merasa kenal, ambil saja. Tidak perlu bukti, dari wajahnya saja kami percaya.</p>
+    <ul class="rak-daftar" id="rak-daftar"></ul>
+  </div>
+</section>
+</main>
+
+<footer class="kaki">
+  <div class="kaki-dalam">
+    <div>
+      <h2>Jam layanan</h2>
+      <p>Buka setiap kali terasa ada yang kurang.</p>
+    </div>
+    <div>
+      <h2>Soal berkas kamu</h2>
+      <p>Semua laporan disimpan di browser kamu sendiri dan tidak dikirim ke mana-mana. Mungkin itu sebabnya belum ketemu.</p>
+    </div>
+    <div>
+      <h2>Kalau hilangnya betulan</h2>
+      <p>Kantor ini cuma mainan. Untuk barang, dokumen, atau orang yang benar-benar hilang, lapor ke kantor polisi terdekat atau telepon 110.</p>
+    </div>
+    <p class="kaki-pembuat">Dibuat oleh <a href="https://github.com/GekYutaa" rel="me noopener">Shintya</a></p>
+  </div>
+</footer>
+
+<div class="kabar-singkat" id="kabar-singkat" role="status" aria-live="polite"></div>
+
+<noscript><p class="tanpa-js">Petugas kami butuh JavaScript untuk bisa mengecap. Nyalakan dulu, lalu muat ulang halaman ini.</p></noscript>
+</body>
+</html>
